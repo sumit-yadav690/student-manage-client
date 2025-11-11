@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+.form{
+    padding: 0 0% 0 10%;
+}
+input{
+    width: 290px;
+}
+select{
+    width: 290px;
+}
+.header{
+  background-color: rgb(36,93,168);
+}
+
+.homeimg{
+    width: 350px;
+    height: 500px;
+    box-shadow: 8px 8px rgb(255, 255, 255);
+}
+.grad {
+  background-image: linear-gradient(to bottom right, rgb(19,169,243), rgb(36,93,168));
+  
+}
+.zoom-out-hover {
+  transition: transform 0.3s ease;
+}
+
+.zoom-out-hover:hover {
+  transform: scale(0.95); /* Zoom out */
+   background-image: linear-gradient(to bottom left, rgb(36,93,168), rgb(19,169,243));
+}
+
+.logo img{
+  width: 70px;
+  height: 55px;
+}
+
+hr{
+  width:100%;
+}
+.main-body{
+  background-image: url(assets/bg2.png);
+  background-position:center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 88vh;
+}
+
+
+
+
+
+
+
+
